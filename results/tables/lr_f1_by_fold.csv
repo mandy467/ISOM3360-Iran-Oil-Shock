@@ -1,0 +1,3 @@
+model,threshold,2014-15,2016-17,2018-19,2020-21
+"Logistic regression, default weights",0.5,0.667,0.776,0.769,0.512
+"Logistic regression, tuned",0.5,0.708,0.787,0.851,0.574

@@ -1,0 +1,151 @@
+iso3,cluster,country_name,income_group
+AFG,low_exposure,Afghanistan,Low income
+AGO,exporter,Angola,Lower middle income
+ALB,low_exposure,Albania,Upper middle income
+ARE,exporter,United Arab Emirates,High income
+ARG,producer,Argentina,Upper middle income
+ARM,low_exposure,Armenia,Upper middle income
+AUS,producer,Australia,High income
+AUT,producer,Austria,High income
+AZE,exporter,Azerbaijan,Upper middle income
+BEL,importer,Belgium,High income
+BEN,low_exposure,Benin,Lower middle income
+BFA,low_exposure,Burkina Faso,Low income
+BGD,low_exposure,Bangladesh,Lower middle income
+BGR,importer,Bulgaria,High income
+BHR,importer,Bahrain,High income
+BIH,importer,Bosnia and Herzegovina,Upper middle income
+BLR,importer,Belarus,Upper middle income
+BLZ,low_exposure,Belize,Upper middle income
+BOL,low_exposure,Bolivia,Lower middle income
+BRA,producer,Brazil,Upper middle income
+BRN,exporter,Brunei Darussalam,High income
+BTN,low_exposure,Bhutan,Lower middle income
+BWA,low_exposure,Botswana,Upper middle income
+CAN,producer,Canada,High income
+CHE,low_exposure,Switzerland,High income
+CHL,importer,Chile,High income
+CHN,producer,China,Upper middle income
+CIV,importer,Cote d'Ivoire,Lower middle income
+CMR,producer,Cameroon,Lower middle income
+COD,producer,"Congo, Dem. Rep.",Low income
+COG,exporter,"Congo, Rep.",Lower middle income
+COL,producer,Colombia,Upper middle income
+CRI,low_exposure,Costa Rica,High income
+CUB,producer,Cuba,Upper middle income
+CZE,low_exposure,Czechia,High income
+DEU,producer,Germany,High income
+DNK,producer,Denmark,High income
+DOM,low_exposure,Dominican Republic,Upper middle income
+DZA,exporter,Algeria,Upper middle income
+ECU,exporter,Ecuador,Upper middle income
+EGY,producer,"Egypt, Arab Rep.",Lower middle income
+ESP,low_exposure,Spain,High income
+EST,low_exposure,Estonia,High income
+ETH,low_exposure,Ethiopia,Low income
+FIN,importer,Finland,High income
+FJI,low_exposure,Fiji,Upper middle income
+FRA,producer,France,High income
+FSM,low_exposure,"Micronesia, Fed. Sts.",Upper middle income
+GAB,exporter,Gabon,Upper middle income
+GEO,low_exposure,Georgia,Upper middle income
+GHA,producer,Ghana,Lower middle income
+GIN,low_exposure,Guinea,Lower middle income
+GRC,importer,Greece,High income
+GTM,low_exposure,Guatemala,Upper middle income
+GUY,exporter,Guyana,High income
+HND,low_exposure,Honduras,Lower middle income
+HRV,importer,Croatia,High income
+HTI,low_exposure,Haiti,Lower middle income
+HUN,producer,Hungary,High income
+IDN,producer,Indonesia,Upper middle income
+IND,importer,India,Lower middle income
+IRL,low_exposure,Ireland,High income
+IRN,exporter,"Iran, Islamic Rep.",Upper middle income
+IRQ,exporter,Iraq,Upper middle income
+ISL,low_exposure,Iceland,High income
+ISR,importer,Israel,High income
+ITA,producer,Italy,High income
+JAM,importer,Jamaica,Upper middle income
+JOR,importer,Jordan,Upper middle income
+JPN,importer,Japan,High income
+KAZ,exporter,Kazakhstan,Upper middle income
+KEN,low_exposure,Kenya,Lower middle income
+KGZ,low_exposure,Kyrgyz Republic,Lower middle income
+KHM,low_exposure,Cambodia,Lower middle income
+KIR,low_exposure,Kiribati,Lower middle income
+KOR,importer,"Korea, Rep.",High income
+KWT,exporter,Kuwait,High income
+LAO,low_exposure,Lao PDR,Lower middle income
+LBN,low_exposure,Lebanon,Lower middle income
+LBY,exporter,Libya,Upper middle income
+LKA,low_exposure,Sri Lanka,Upper middle income
+LTU,importer,Lithuania,High income
+LUX,low_exposure,Luxembourg,High income
+LVA,low_exposure,Latvia,High income
+MAR,low_exposure,Morocco,Lower middle income
+MDG,low_exposure,Madagascar,Low income
+MDV,low_exposure,Maldives,Upper middle income
+MEX,producer,Mexico,Upper middle income
+MHL,low_exposure,Marshall Islands,Upper middle income
+MLI,low_exposure,Mali,Low income
+MMR,low_exposure,Myanmar,Lower middle income
+MNG,low_exposure,Mongolia,Upper middle income
+MOZ,low_exposure,Mozambique,Low income
+MRT,low_exposure,Mauritania,Lower middle income
+MUS,low_exposure,Mauritius,Upper middle income
+MYS,producer,Malaysia,Upper middle income
+NAM,low_exposure,Namibia,Lower middle income
+NER,low_exposure,Niger,Low income
+NGA,exporter,Nigeria,Lower middle income
+NIC,importer,Nicaragua,Lower middle income
+NLD,importer,Netherlands,High income
+NOR,producer,Norway,High income
+NPL,low_exposure,Nepal,Lower middle income
+NRU,low_exposure,Naoero,High income
+NZL,producer,New Zealand,High income
+OMN,exporter,Oman,High income
+PAK,producer,Pakistan,Lower middle income
+PAN,low_exposure,Panama,High income
+PER,producer,Peru,Upper middle income
+PHL,importer,Philippines,Upper middle income
+PLW,low_exposure,Palau,High income
+PNG,producer,Papua New Guinea,Lower middle income
+POL,importer,Poland,High income
+PRK,low_exposure,"Korea, Dem. People's Rep.",Low income
+PRT,importer,Portugal,High income
+PRY,low_exposure,Paraguay,Upper middle income
+PSE,low_exposure,West Bank and Gaza,Lower middle income
+QAT,exporter,Qatar,High income
+ROU,producer,Romania,High income
+RUS,exporter,Russian Federation,High income
+RWA,low_exposure,Rwanda,Low income
+SAU,exporter,Saudi Arabia,High income
+SDN,producer,Sudan,Low income
+SEN,importer,Senegal,Lower middle income
+SGP,importer,Singapore,High income
+SLB,low_exposure,Solomon Islands,Lower middle income
+SLV,low_exposure,El Salvador,Upper middle income
+SRB,importer,Serbia,Upper middle income
+SUR,low_exposure,Suriname,Upper middle income
+SVK,low_exposure,Slovak Republic,High income
+SVN,low_exposure,Slovenia,High income
+SWE,low_exposure,Sweden,High income
+SYR,exporter,Syrian Arab Republic,Low income
+TCD,producer,Chad,Low income
+THA,producer,Thailand,Upper middle income
+TJK,low_exposure,Tajikistan,Lower middle income
+TKM,low_exposure,Turkmenistan,Upper middle income
+TTO,importer,Trinidad and Tobago,High income
+TUN,producer,Tunisia,Lower middle income
+TUR,producer,Turkiye,Upper middle income
+TZA,low_exposure,Tanzania,Lower middle income
+UKR,producer,Ukraine,Upper middle income
+URY,importer,Uruguay,High income
+USA,producer,United States,High income
+UZB,producer,Uzbekistan,Lower middle income
+VEN,exporter,"Venezuela, RB",Lower middle income
+VNM,producer,Viet Nam,Upper middle income
+YEM,exporter,"Yemen, Rep.",Low income
+ZAF,low_exposure,South Africa,Upper middle income
+ZMB,low_exposure,Zambia,Lower middle income

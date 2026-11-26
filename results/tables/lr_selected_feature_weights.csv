@@ -1,0 +1,6 @@
+,plain_name,weight,odds_multiplier
+slog_inflation,Inflation,2.335,10.33
+shock_x_log_intensity,Brent change x oil intensity,0.378,1.46
+slog_fx_change,Exchange-rate change,0.267,1.31
+import_burden_change,Change in import burden,0.244,1.28
+cluster_importer,Crude-importer cluster,-0.084,0.92

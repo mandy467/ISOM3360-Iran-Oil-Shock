@@ -1,0 +1,6 @@
+feature,coefficient,meaning,odds_multiplier_per_sd,odds_multiplier_flag_0_to_1
+cluster_importer,-0.08352826610524162,Crude-importer cluster flag,0.9198650853004503,0.8083864198495913
+import_burden_change,0.24396610880316605,Change in log crude import burden,1.2763010743855268,
+slog_fx_change,0.26653843461058796,Exchange-rate change (signed log),1.3054377623631856,
+shock_x_log_intensity,0.3776609061215456,Brent change × log oil intensity,1.4588681657281162,
+slog_inflation,2.334859965670866,Current inflation (signed log),10.328013551651638,

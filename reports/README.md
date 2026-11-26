@@ -1,7 +1,7 @@
 # Reports
 
-- `progress_report/` - due Nov 5, 11:59pm
-- `final_report/` - due Nov 26, 11:59pm (10 pages excl. references and appendix)
+- `progress_report/` contains the November 5 progress draft.
+- `final_report/` contains the November 26 final report in PDF and editable Word format.
 
-Write the report in Google Docs or Word, then save the final PDF here.
-Report figures come from `results/figures/` so they always match the code.
+The final report uses figures generated in `results/figures/` and tables generated in `results/tables/`.
+Its eight main-text pages are followed by references and appendices.

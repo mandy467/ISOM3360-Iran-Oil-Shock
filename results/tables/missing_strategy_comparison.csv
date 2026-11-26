@@ -1,0 +1,7 @@
+model,n_features,cv_f1,cv_auc,precision,recall,f1,roc_auc,new_onset_recall
+missing_drop_rows,7,0.6467,0.9009,0.6173,0.8621,0.7194,0.9447,0.0
+missing_drop_columns,5,0.6176,0.9026,0.6857,0.8276,0.75,0.947,0.0
+missing_median,7,0.6115,0.9007,0.6857,0.8276,0.75,0.948,0.0
+missing_mean,7,0.599,0.9038,0.6901,0.8448,0.7597,0.9479,0.0
+missing_knn5,7,0.5819,0.8983,0.6957,0.8276,0.7559,0.9472,0.0
+missing_median_flags,7,0.5635,0.8956,0.662,0.8103,0.7287,0.9499,0.0

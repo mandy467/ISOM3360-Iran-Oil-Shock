@@ -1,0 +1,6 @@
+model,cv_f1,cv_auc,precision,recall,f1,roc_auc,new_onset_recall,combinations,best_params
+tuned_logreg,0.73,0.9222,0.4,0.931,0.5596,0.9511,0.3333,15,"{'C': 1, 'class_weight': {0: 1, 1: 3}}"
+tuned_tree,0.6768,0.8773,0.5652,0.8966,0.6933,0.9295,0.0,40,"{'class_weight': None, 'max_depth': 2, 'min_samples_leaf': 1}"
+tuned_knn,0.6032,0.8453,0.7288,0.7414,0.735,0.905,0.0,12,"{'n_neighbors': 7, 'weights': 'distance'}"
+tuned_random_forest,0.7026,0.8951,0.4,0.8966,0.5532,0.9406,0.1667,24,"{'class_weight': 'balanced', 'max_depth': 8, 'min_samples_leaf': 5}"
+tuned_gradient_boosting,0.696,0.8928,0.3176,0.931,0.4737,0.9466,0.3333,24,"{'class_weight': 'balanced', 'learning_rate': 0.03, 'max_depth': 3, 'max_iter': 100}"

@@ -1,0 +1,9 @@
+# Direct dependencies used for the clean Phase 4 rerun with Python 3.12.2.
+numpy==2.5.4
+pandas==3.1.0
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+jupyterlab==4.6.5
+nbconvert==7.17.2
+ipykernel==7.4.0

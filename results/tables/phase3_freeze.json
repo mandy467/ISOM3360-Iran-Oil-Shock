@@ -1,0 +1,29 @@
+{
+  "features_in_order": [
+    "slog_inflation",
+    "slog_fx_change",
+    "shock_x_log_intensity",
+    "cluster_importer",
+    "import_burden_change"
+  ],
+  "model": "thresh_logreg",
+  "settings": {
+    "C": 1,
+    "class_weight": {
+      "0": 1,
+      "1": 3
+    }
+  },
+  "threshold": 0.5,
+  "random_seed": 42,
+  "sha256": {
+    "data/processed/panel.csv": "6dd32aaf20984af41abe82b59911bca4687a17441a9159a72dd2a0a07c044af6",
+    "data/processed/clusters.csv": "4cf95b238128e000d8a10c0efe7f6e3ced5a5bfb0eece307caca89ff642b3c21",
+    "data/raw/03_global_market_monthly_master.csv": "8914ba7f6b8eccf12034c77d6b614f99575b3d2c37c3664fcc764c277d551899",
+    "results/tables/selected_features.csv": "da926f65fffdf73bd9829be8fd7a4f546d661a13980359055d707ef127b6bf21",
+    "results/tables/tuned_models.csv": "7dabd4d87133ab36f5f67716adca85717adfd46ee4b5fe10e011fa7e1c5233b1",
+    "src/config.py": "6d8087def97de5e99d325ecb66ad6fcc59f525702cf10168aefabafa7ff7921b",
+    "src/features.py": "bc250dbbb0164a2a2d27e37b29160f4963e1a8e4b1879cd55e0edfc6c85eb79d",
+    "src/utils.py": "02920764ed14c44c5112fc5d5b9dcf058fc7b4257f52a6c2e65b1d6b319131b4"
+  }
+}
